@@ -218,6 +218,7 @@ body {
   }
 }
 .card__name {
+  font-size: var(--text-preset-4-size);
 }
 
 .card__price {
